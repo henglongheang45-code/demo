@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCH Fashion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-circle">GENZ</div>
+                <span class="logo-text">GENZ FASHION</span>
+            </a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#new">New</a>
+            </div>
+            <div class="nav-icons">
+                <button class="icon-btn">🔍</button>
+                <button class="icon-btn cart">
+                    🛒
+                    <span class="cart-badge">0</span>
+                </button>
+                <button class="icon-btn">👤</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-left">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="reveal-text">NEW</span>
+                        <span class="reveal-text delay-1">COLLECTION</span>
+                    </h1>
+                    <p class="hero-subtitle">Summer 2024</p>
+                </div>
+                <div class="hero-image-main reveal-image">
+                    <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=600&h=800&fit=crop" alt="Fashion Model">
+                </div>
+                <a href="#collections" class="btn-primary">Go to Shop →</a>
+            </div>
+            <div class="hero-right">
+                <div class="hero-image-secondary reveal-image delay-2">
+                    <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400&h=500&fit=crop" alt="Fashion Model">
+                </div>
+                <div class="hero-image-tertiary reveal-image delay-3">
+                    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=400&fit=crop" alt="Fashion Detail">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New This Week -->
+    <section class="new-this-week" id="new">
+        <div class="section-header">
+            <div class="section-title">
+                <h2>NEW</h2>
+                <div class="title-row">
+                    <h2>THIS WEEK</h2>
+                    <span class="badge">50</span>
+                </div>
+            </div>
+            <a href="#" class="see-all">See All →</a>
+        </div>
+        <div class="products-scroll">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=300&h=400&fit=crop" alt="T-Shirt">
+                    <span class="product-badge">NEW</span>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="product-info">
+                    <h3>Abstract Line Art T-Shirt</h3>
+                    <p class="price">$89</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=400&fit=crop" alt="T-Shirt">
+                    <span class="product-badge">NEW</span>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="product-info">
+                    <h3>Basic White Oversized Tee</h3>
+                    <p class="price">$59</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=300&h=400&fit=crop" alt="T-Shirt">
+                    <span class="product-badge">NEW</span>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="product-info">
+                    <h3>Blurred Graphic Print Tee</h3>
+                    <p class="price">$79</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=300&h=400&fit=crop" alt="Shirt">
+                    <span class="product-badge">NEW</span>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="product-info">
+                    <h3>Zipper Full Sleeve Shirt</h3>
+                    <p class="price">$99</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections -->
+    <section class="collections" id="collections">
+        <div class="collections-header">
+            <div class="section-title">
+                <h2>XIV</h2>
+                <h2>COLLECTIONS</h2>
+                <p class="collection-year">23-24</p>
+            </div>
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">ALL</button>
+                <button class="filter-btn" data-filter="men">Men</button>
+                <button class="filter-btn" data-filter="women">Women</button>
+                <button class="filter-btn" data-filter="kids">Kids</button>
+            </div>
+        </div>
+        <div class="collections-grid">
+            <div class="collection-item" data-category="men">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400&h=500&fit=crop" alt="T-Shirt">
+                </div>
+                <div class="product-info">
+                    <h3>Olive Heavyweight T-Shirt</h3>
+                    <p class="price">$69</p>
+                </div>
+            </div>
+            <div class="collection-item" data-category="men">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=500&fit=crop" alt="Jeans">
+                </div>
+                <div class="product-info">
+                    <h3>Distressed Straight Fit Jeans</h3>
+                    <p class="price">$120</p>
+                </div>
+            </div>
+            <div class="collection-item" data-category="men">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=400&h=500&fit=crop" alt="T-Shirt">
+                </div>
+                <div class="product-info">
+                    <h3>Basic Heavyweight T-Shirt</h3>
+                    <p class="price">$59</p>
+                </div>
+            </div>
+            <div class="collection-item" data-category="men">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1618354691438-25bc04584c23?w=400&h=500&fit=crop" alt="T-Shirt">
+                </div>
+                <div class="product-info">
+                    <h3>Logo Essential Black Tee</h3>
+                    <p class="price">$75</p>
+                </div>
+            </div>
+            <div class="collection-item" data-category="men">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1571945153237-4929e783af4a?w=400&h=500&fit=crop" alt="T-Shirt">
+                </div>
+                <div class="product-info">
+                    <h3>Gray Premium Cotton Tee</h3>
+                    <p class="price">$65</p>
+                </div>
+            </div>
+            <div class="collection-item" data-category="men">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=400&h=500&fit=crop" alt="T-Shirt">
+                </div>
+                <div class="product-info">
+                    <h3>Geometric Print White Tee</h3>
+                    <p class="price">$85</p>
+                </div>
+            </div>
+        </div>
+        <div class="load-more-container">
+            <button class="btn-outline">Load More</button>
+        </div>
+    </section>
+
+    <!-- Approach Section -->
+    <section class="approach">
+        <div class="approach-container">
+            <div class="approach-text">
+                <h2 class="approach-title">OUR APPROACH TO<br>FASHION DESIGN</h2>
+                <p class="approach-desc">At Origin8, we blend creativity with craftsmanship to create fashion that transcends trends and stands the test of time. Each design is meticulously crafted, ensuring the highest quality and exquisite finish.</p>
+                <p class="approach-desc">We believe in sustainable practices, using premium materials that not only look good but feel good against your skin. Our commitment to ethical manufacturing ensures that every piece tells a story of responsible fashion.</p>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">New Designs</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Premium Quality</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">24h</span>
+                        <span class="stat-label">Fast Shipping</span>
+                    </div>
+                </div>
+            </div>
+            <div class="approach-images">
+                <div class="approach-image-large">
+                    <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=500&h=650&fit=crop" alt="Fashion">
+                </div>
+                <div class="approach-image-small">
+                    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=350&h=350&fit=crop" alt="Fashion Detail">
+                </div>
+                <div class="since-badge">SINCE<br>2020</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-circle">MCH</div>
+                        <span class="logo-text">MCH FASHION</span>
+                    </div>
+                    <p class="footer-desc">Unapologetic Gen Z fashion—bold, raw, and digital-first. Creating timeless pieces that transcend trends.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-btn">IG</a>
+                        <a href="#" class="social-btn">TW</a>
+                        <a href="#" class="social-btn">FB</a>
+                        <a href="#" class="social-btn">YT</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Best Sellers</a></li>
+                        <li><a href="#">Collections</a></li>
+                        <li><a href="#">Sale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-branding">
+                <h2 class="branding-text">GenZ</h2>
+                <h2 class="branding-text">Style</h2>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 MCH Fashion. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <button class="scroll-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
